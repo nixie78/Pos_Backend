@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "TRML T200",
+      "price": 550000,
+      "description": "Dual battery Boxmod"
+    },
+    {
+      "id": "2",
+      "name": "TRML T99",
+      "price": 520000,
+      "description": "Single Battery Boxmod"
+    },
+    {
+      "id": "3",
+      "name": "Stalk D2",
+      "price": 300000,
+      "description": "Dual Coil atomizer"
+    },
+    {
+      "id": "4",
+      "name": "PVR2000",
+      "price": 50000,
+      "description": "Battery 18650 2000mAh 50A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
